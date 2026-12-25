@@ -1,16 +1,15 @@
-## Hi there 👋
+# Howdy, I'm ColombiaBarron 🏔️
 
-<!--
-**ColombiaBarron/ColombiaBarron** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Creating with code. Self-taught programmer.
 
-Here are some ideas to get you started:
+Hi everyone! I'm a security engineer who enjoys plants. JavaScript tinkerer. Refactoring my side projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Curious about:** Linux, databases and debugging
+
+**Spoken languages:** Conversational Russian
+
+**A few things about me:** Self-taught programmer · Scala.
+
+**These days:** Learning JavaScript and SQL; Building a tiny web service.
+
+**Toolbox:** TypeScript, React & Node.js, Java, Python, Python & PyTorch, SQL & PostgreSQL, Rust, Kotlin
